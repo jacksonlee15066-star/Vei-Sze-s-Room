@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Comment - Lee Vei Sze</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <!-- 顶栏导航 -->
+        <nav class="navbar">
+            <div class="logo">Vei Sze's Room</div> 
+            <div class="navigation">
+                <a href="index.html">Homepage</a>
+                <a href="My_Bio.html">Biodata</a>
+                <a href="My_Portfolio.html">Portfolio</a>
+                <a href="My_Video.html">Video</a>
+                <a href="Comment.html" class="active">Comment</a>
+            </div>
+        </nav>
+
+        <!-- 主体内容区 -->
+        <!-- 主体内容区 -->
+        <main class="comment-container">
+            <h1>Leave a Comment</h1>
+            <p class="subtitle">I'd love to hear your thoughts about my room and projects!</p>
+
+            <!-- 留言表单卡片 -->
+            <div class="comment-card">
+                <form id="commentForm" action="#" method="POST">
+                    <!-- 姓名输入框 -->
+                    <div class="form-group">
+                        <label for="name">Your Name:</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                    </div>
+
+                    <!-- 邮箱输入框 -->
+                    <div class="form-group">
+                        <label for="email">Your Email:</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <!-- 留言文本域 -->
+                    <div class="form-group">
+                        <label for="message">Your Message:</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your comments here..." required></textarea>
+                    </div>
+
+                    <!-- 提交按钮 -->
+                    <button type="submit" class="btn submit-btn">Submit Comment</button>
+                </form>
+            </div>
+
+            <!-- 访客留言展示区 -->
+            <div class="comment-list" id="commentList">
+                <h3>Visitor Messages</h3>
+
+                <div class="comment-card">
+                    <div class="comment-header">
+                        <strong>Vei Sze (Owner)</strong>
+                        <span class="comment-date">Pinned</span>
+                    </div>
+                    <p>Welcome to my room! Feel free to leave a message below</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>&copy; 2026 Lee Vei Sze | Comment Page</footer>
+        <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Back to top">&uarr;</button>
+        <script src="script.js"></script>
+    </body>
+</html>

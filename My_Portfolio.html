@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Welcome To My Portfolio - Lee Vei Sze</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <nav class="navbar">
+            <div class="logo">Vei Sze's Room</div> 
+            <div class="navigation">
+                <a href="index.html">Homepage</a>
+                <a href="My_Bio.html">Biodata</a>
+                <a href="My_Portfolio.html" class="active">Portfolio</a>
+                <a href="My_Video.html">Video</a>
+                <a href="Comment.html">Comment</a>
+            </div>
+        </nav>
+
+        <main class="portfolio">
+            <h1>My Portfolio</h1>
+            <p class="subtitle">These are some of my creative works and projects:</p>
+
+            <div class="filter-buttons">
+                <button type="button" class="filter-btn active" data-filter="all">All Reports</button>
+                <button type="button" class="filter-btn" data-filter="security">Cyber Security</button>
+                <button type="button" class="filter-btn" data-filter="system">System Analysis & Design</button>
+                <button type="button" class="filter-btn" data-filter="business">Computer Network</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid">
+                
+                <!-- Report Card 1 -->
+                <div class="work-card" data-category="security">
+                    <img src="cyber.png" alt="Cyber Security Report Preview">
+                    <div class="work-content">
+                        <h3>Cyber Security Assessment Report</h3>
+                        <p>Information and data security evaluation aligned with ISO/IEC 27001:2022 and NIST CSF 2.0.</p>
+                        <a href="Cyber Security Group Report.pdf" target="_blank" class="btn">Open PDF Report</a>
+                    </div>
+                </div>
+
+                <!-- Report Card 2 -->
+                <div class="work-card" data-category="system">
+                    <img src="Saad.png" alt="System Analysis Report Preview">
+                    <div class="work-content">
+                        <h3>Think Note: System Analysis &amp; Design</h3>
+                        <p>System architecture proposal and UI/UX design for an AI-assisted study application.</p>
+                        <a href="IM32503 Group Assignment FIN session 2025_2026.pdf" target="_blank" class="btn">Open PDF Report</a>
+                    </div>
+                </div>
+
+                <!-- Report Card 3 -->
+                <div class="work-card" data-category="network">
+                    <img src="computer-network.png" alt="Computer Network Report Preview">
+                    <div class="work-content">
+                        <h3>Computer Network Assessment Report</h3>
+                        <p>Investigating And Analysis The Range Of The Network In Village</p>
+                        <a href="Group project Computer Network.pdf" target="_blank" class="btn">Open PDF Report</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="nav-button">
+                <a href="index.html" class="button-home">Back to my Room</a>
+                <a href="My_Bio.html" class="button-bio">Explore My Bio</a>
+                <a href="My_Video.html" class="button-video">What have I Create</a>
+                <a href="Comment.html" class="button-comment">Comment About Me</a>
+            </div>
+        </main>
+
+        <!-- Lightbox Preview Modal -->
+        <div id="lightboxModal" class="lightbox-modal">
+            <span id="closeLightbox" class="lightbox-close">&times;</span>
+            <div class="lightbox-content">
+                <img id="lightboxImg" src="" alt="Preview">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxDesc"></p>
+            </div>
+        </div>
+
+        <footer>&copy; 2026 Lee Vei Sze | My Portfolio</footer>
+        <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Back to top">&uarr;</button>
+        <script src="script.js"></script>
+    </body>
+</html>

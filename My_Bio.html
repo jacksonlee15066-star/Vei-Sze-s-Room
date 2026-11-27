@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Welcome To My Biodata - Lee Vei Sze</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <nav class="navbar">
+            <div class="logo">Vei Sze's Room</div>
+            <div class="navigation">
+                <a href="index.html">Homepage</a>
+                <a href="My_Bio.html" class="active">Biodata</a>
+                <a href="My_Portfolio.html">Portfolio</a>
+                <a href="My_Video.html">Video</a>
+                <a href="Comment.html">Comment</a>
+            </div>
+        </nav>
+        <h1 class="page-title">My Biodata</h1>
+        <main class="biodata">
+            <div class="bio-info">
+                <img src="bio .jpeg" alt="My Photo" class="profile-photo">
+                <div class="bio-details">
+                <p><strong>Name: </strong>Lee Vei Sze &nbsp;&nbsp;|&nbsp;&nbsp;<strong>Age: </strong>24</p>
+                <p><strong>Birthday: </strong>30 June 2002</p>
+                <p><strong>State: </strong>Sabah</p>
+                <p><strong>Nationality: </strong>Malaysia</p>
+                <p><strong>Hobbies: </strong>Playing Games</p>
+            </div>
+            </div>
+
+            <div class="timetable">
+                <h2>My Time Table</h2>
+                <table class="timetable-style">
+                    <tr>
+                        <!-- rowspan="2" 让 Time 上下合并两行，左边就不会多出一个空白格子 -->
+                        <th rowspan="2">Time</th>
+                        <!-- colspan="5" 横跨 Monday 到 Friday 共 5 列 -->
+                        <th colspan="5">Day</th>
+                    </tr>
+                    <tr>
+                        <th>Monday</th>
+                        <th>Tuesday</th>
+                        <th>Wednesday</th>
+                        <th>Thursday</th>
+                        <th>Friday</th>
+                    </tr>
+                    <tr>
+                        <td>08.00 - 10.00</td>
+                        <td>Web Programming</td>
+                        <td>AR Tutorial</td>
+                        <td>Computer Graphics</td>
+                        <td>Computer Graphics Tutorial</td>
+                        <td>Accounting</td>
+                    </tr>
+                    <tr>
+                        <td>10.00 - 14.00</td>
+                        <!-- 这里同样改为 colspan="5" -->
+                        <th colspan="5">Rest</th>
+                    </tr>
+                    <tr>
+                        <td>14.00 - 16.00</td>
+                        <td>Web Programming Tutorial</td>
+                        <td>None</td>
+                        <td>None</td>
+                        <td>AR</td>
+                        <td>Cyber Security</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="nav-button">
+                <a href="index.html" class="button-home">Back to my Room</a>
+                <a href="My_Portfolio.html" class="button-portfolio">My Portfolio</a>
+                <a href="My_Video.html" class="button-video">What have I Create</a>
+                <a href="Comment.html" class="button-comment">Comment About Me</a>
+            </div>
+        </main>
+
+        <footer>&copy; 2026 Lee Vei Sze | My Biodata</footer>
+        <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Back to top">&uarr;</button>
+        <script src="script.js"></script>
+    </body>
+</html>
